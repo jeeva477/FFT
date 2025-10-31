@@ -1,0 +1,63 @@
+<html>
+    <head>
+        <title>Error Handling In Java Script</title>
+    </head>
+    <body>
+        <h1>Error Handling In Java Script</h1>
+        <script>
+            //let a =x;
+            //console.log(a)
+        //    try{
+        //      let a =x;
+        //      console.log(a) ;
+        //    }catch(error){
+        //        console.log("error is solved :" +error.message);
+//
+  //          }finally{
+//
+  //          }
+        //    function CheckAge(age){
+        //      if(age < 18){
+        //            throw new Error("age must be greater than 18 ....");
+        //       }
+         //       return "granted access!"
+        //    }
+        //    try{
+        //        console.log(CheckAge(19));
+        //        console.log(CheckAge(7));
+
+//            }catch(error){
+  //              console.log("Error: " +error.message);
+//
+  //          }finally{
+    //            console.log("Checking is completed")
+                
+      //      }
+      function CheckGender(gen){
+        if(gen == "male"){
+            throw new Error("you are male ")
+        }
+        return "Access Granted"
+        if(gen== "Female"){
+            throw new Error("you are  Female ")
+        }
+}
+try{
+    console.log(CheckGender("female"));
+    
+}
+catch(error){
+   console.log("Error: " +error.message);
+}
+finally{
+    console.log("Checking is completed")
+}
+
+     
+      
+
+      
+    
+        </script>
+    </body>
+</html>

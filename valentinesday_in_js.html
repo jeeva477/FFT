@@ -1,0 +1,73 @@
+<html> 
+<head> 
+<title>Valentines Week in JS</title> 
+<style> 
+h1 { 
+  text-align: center; 
+  background-color: aqua; 
+  box-shadow: 2px 2px 5px black; 
+  padding: 10px;
+} 
+body { 
+  text-align: center; 
+  background: linear-gradient(pink, aqua); 
+  font-family: Arial, sans-serif;
+} 
+.valentine-box {
+  padding: 20px;
+  margin: 30px auto;
+  width: 80%;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  box-shadow: 0px 0px 10px darkblue;
+  font-size: 18px;
+  line-height: 1.6;
+}
+</style> 
+</head> 
+<body> 
+<h1>VALENTINE’S WEEK IN JS</h1> 
+
+<script> 
+let a = Number(prompt("Enter a date (7,8,9,10,11,12,13,14): "));
+
+if (7 <= a && a <= 14) { 
+  switch(a) { 
+    case 7: 
+      document.write("<div class='valentine-box'><b>FEB 07 : ROSE DAY</b><br><br>🌹 Happy Rose Day! Just like a rose is a symbol of pure love, let this message be a symbol of my deep love and affection for you. 💖</div>"); 
+      break;
+
+    case 8: 
+      document.write("<div class='valentine-box'><b>FEB 08 : PROPOSE DAY</b><br><br>💍 Propose Day is for expressing romantic feelings and making heartfelt commitments. A perfect day for confessions of love!</div>"); 
+      break;
+
+    case 9: 
+      document.write("<div class='valentine-box'><b>FEB 09 : CHOCOLATE DAY</b><br><br>🍫 Chocolate Day is all about celebrating sweetness and love with chocolates, making bonds even sweeter!</div>"); 
+      break;
+
+    case 10: 
+      document.write("<div class='valentine-box'><b>FEB 10 : TEDDY DAY</b><br><br>🧸 Teddy Day is for gifting soft, cuddly teddies that symbolize warmth, comfort, and everlasting love.</div>"); 
+      break;
+
+    case 11: 
+      document.write("<div class='valentine-box'><b>FEB 11 : PROMISE DAY</b><br><br>🤝 Promise Day is a reminder to make strong, heartfelt commitments to your loved ones, building trust and support forever.</div>"); 
+      break;
+
+    case 12: 
+      document.write("<div class='valentine-box'><b>FEB 12 : HUG DAY</b><br><br>🤗 Hug Day is for warm embraces that speak louder than words — spreading comfort, love, and joy!</div>"); 
+      break;
+
+    case 13: 
+      document.write("<div class='valentine-box'><b>FEB 13 : KISS DAY</b><br><br>💋 Kiss Day is for sealing love with affection, deep emotions, and beautiful romantic memories.</div>"); 
+      break;
+
+    case 14: 
+      document.write("<div class='valentine-box'><b>FEB 14 : VALENTINE’S DAY</b><br><br>❤️ Valentine’s Day is a global celebration of love, marked with flowers, chocolates, and heartfelt moments with your special ones.</div>"); 
+      break;
+  }
+} else { 
+  document.write("<div class='valentine-box'><b>Not a Valentine’s Week Date!</b></div>"); 
+}
+</script> 
+</body> 
+</html>

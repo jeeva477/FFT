@@ -1,0 +1,70 @@
+<html>
+<head>
+    <title>CSS Animations</title>
+    <style>
+        h1 {
+            text-align: center;
+            color: rgb(208, 155, 39);
+            text-decoration: underline black;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 40px; 
+            margin-top: 50px;
+        } 
+
+        .shape {
+            width: 100px;
+            height: 100px;
+            position: relative;
+            animation: move 4s infinite;
+        }
+
+        .circle {
+            background-color: rgb(161, 161, 255);
+            border-radius: 50%;
+        }
+
+     
+        .square {
+            background-color: rgb(0, 255, 128);
+            transform: rotate(45deg);
+            
+        }
+
+      
+        .rectangle {
+            width: 150px;
+            height: 80px;
+            background-color: rgb(255, 1, 200);
+          
+        }
+        .triangle{
+            background-color: rgb(228, 104, 22);
+        }
+        
+
+        @keyframes move {
+            0% { left: 0px; }
+            50% { left: 150px; background: red; }
+            100%{ left: 0px; background: gold; }
+            50%{ left: 0x;background: rgb(157, 255, 11);}
+        }
+        body{
+            background-color: rgb(6, 39, 39);
+            
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Animations</h1>
+    <div class="container">
+        <div class="shape circle"></div>
+        <div class="shape square"></div>
+        <div class="shape rectangle"></div>
+        <div class="shape triangle"></div>
+    </div>
+</body>
+</html>

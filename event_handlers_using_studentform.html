@@ -1,0 +1,101 @@
+
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form using DOM</title>
+    <style>
+        h1{
+            text-align:center;
+        }
+        form {
+            display: grid;
+            gap: 10px;
+            max-width: 400px;
+            margin-bottom: 20px;
+            margin-left: 500px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serifX;
+        }
+        input, button {
+            padding: 8px;
+            font-size: 14px;
+        }
+        #output {
+            background-color: #f8f8f8;
+            margin-left: 500px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            max-width: 400px;
+            border-radius: 8px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        
+        }
+        body{
+            background-color: bisque;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Student Form</h1>
+    <form>
+        <label>Reg. No</label>
+        <input id="Reg" type="number" placeholder="Enter Reg No">
+        
+        <label>Student Name</label>
+        <input id="Name" type="text" placeholder="Enter Name">
+        
+        <label>Student Course</label>
+        <input id="course" type="text" placeholder="Enter Course">
+        
+        <label>Student Mail</label>
+        <input id="mail" type="text" placeholder="Enter Mail ID">
+        
+        <label>Student Ph.Number</label>
+        <input id="num" type="number" placeholder="Enter Phone Number">
+        
+        <label>Student Joining</label>
+        <input id="join" type="date">
+        
+        <label>Student Address</label>
+        <input id="address" type="text" placeholder="Enter Address">
+        
+        <button id="btn" type="submit" >Submit</button>
+    </form>
+
+
+    <div id="output"></div>
+
+    <script>
+        const Reg = document.getElementById("Reg");
+        const Name = document.getElementById("Name");
+        const course = document.getElementById("course");
+        const mail = document.getElementById("mail");
+        const num = document.getElementById("num");
+        const join = document.getElementById("join");
+        const address = document.getElementById("address");
+        const form = document.querySelector("form");
+        const output = document.getElementById("output");
+
+            
+        form.addEventListener("submit", function(event) {
+            event.preventDefault(); 
+
+            output.innerHTML = `
+                <h2>Submitted Details</h2>
+                <p><b>Reg No:</b> ${Reg.value}</p>
+                <p><b>Name:</b> ${Name.value}</p>
+                <p><b>Course:</b> ${course.value}</p>
+                <p><b>Mail ID:</b> ${mail.value}</p>
+                <p><b>Phone Number:</b> ${num.value}</p>
+                <p><b>Date of Joining:</b> ${join.value}</p>
+                <p><b>Address:</b> ${address.value}</p>
+            `;
+
+        });
+    </script>
+</body>
+</html>

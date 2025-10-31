@@ -1,0 +1,65 @@
+<html>
+<head>
+    <title>Fruit Transitions</title>
+    <style>
+        h1 {
+            color: blueviolet;
+            text-decoration: underline black;
+            text-align: center;
+        }
+        .fruits{
+            display: flex;
+             flex-direction: column;
+             align-items: center;
+            gap: 20px;
+        }
+
+        .fruits img {
+            width: 300px;
+            height: 120px;
+            border-radius: 10px;
+            transition: all 1s ease;
+
+        }
+
+        .orange:hover {
+            height: 200px;        
+            opacity: 0.8;
+        }
+
+        .strawberries:hover {
+             width: 200px;
+             opacity: 0.9;
+
+        }
+
+        .blueberry:hover {
+            height: 200px;        
+            opacity: 0.8 ;
+        }        
+        .papaya:hover {
+             height: 200px;        
+            opacity: 0.8;
+        }
+        .pomegranate:hover{
+            height: 200px;
+            opacity: 0.8;
+            
+        }
+        body{
+            background-color: rgb(133, 255, 255);
+        }
+    </style>
+</head>
+<body>
+    <h1>Fruit Transitions</h1>
+    <div class="fruits">
+        <img src="./orange.jpg"" alt="orange" class="orange">
+        <img src="./strawberries.jpeg" alt="strawberries" class="strawberries">
+        <img src="./blueberry.jpg" alt="blueberry" class=".blueberry">
+        <img src="./papaya.jpeg" alt="papaya" class="papaya">
+        <img src="./pomegranate.jpeg" alt="pomegranate" class="pomegranate">
+
+    </div>
+</body>
+</html>

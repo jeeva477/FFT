@@ -1,0 +1,82 @@
+<html>
+<head>
+<title>Case Study 10 – Conditional & Simple Interest</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  margin: 20px;
+  text-align: center;
+}
+h1 {
+  color: transparent;
+  background: linear-gradient(red, black);
+  -webkit-background-clip: text;
+  margin-bottom: 15px;
+}
+.section {
+  margin: 20px auto;
+  width: 60%;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 0px 8px gray;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: left;
+}
+b {
+  color: darkblue;
+}
+</style>
+</head>
+<body>
+
+<h1>CONDITIONAL and SWITCH STATEMENTS IN JS</h1>
+<div class="section" id="condition-output"></div>
+
+<h1>SIMPLE INTEREST</h1>
+<div class="section" id="si-output"></div>
+
+<script>
+// ---- Part 1: Positive/Negative/Zero & Days of Week ----
+let a = Number(prompt("Enter a number for checking (+ve, -ve, 0) and Day of Week (1-7): "));
+let condOut = document.getElementById("condition-output");
+
+if (a > 0) {
+    condOut.innerHTML += `<b>The number ${a} is POSITIVE</b><br>`;
+    switch (a) {
+        case 1: condOut.innerHTML += "Today is SUNDAY<br>"; break;
+        case 2: condOut.innerHTML += "Today is MONDAY<br>"; break;
+        case 3: condOut.innerHTML += "Today is TUESDAY<br>"; break;
+        case 4: condOut.innerHTML += "Today is WEDNESDAY<br>"; break;
+        case 5: condOut.innerHTML += "Today is THURSDAY<br>"; break;
+        case 6: condOut.innerHTML += "Today is FRIDAY<br>"; break;
+        case 7: condOut.innerHTML += "Today is SATURDAY<br>"; break;
+        default: condOut.innerHTML += "Not a valid day of week (Enter 1–7)<br>";
+    }
+} else if (a < 0) {
+    condOut.innerHTML = `<b>The number ${a} is NEGATIVE</b><br>`;
+} else {
+    condOut.innerHTML = `<b>${a} is ZERO</b><br>`;
+}
+
+// ---- Part 2: Simple Interest ----
+let p = Number(prompt("Enter Principal Amount: "));
+let t = Number(prompt("Enter Time Period (years): "));
+let r = Number(prompt("Enter Rate of Interest: "));
+
+let interest = (p * t * r) / 100;
+let siOut = document.getElementById("si-output");
+
+siOut.innerHTML = `
+Principal Amount : ${p}<br>
+Time Period : ${t}<br>
+Rate of Interest : ${r}%<br>
+<b>The Simple Interest is : ${interest}</b><br>
+`;
+</script>
+
+</body>
+</html>
+

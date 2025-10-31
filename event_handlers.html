@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title>Event Handlers in java script</title>
+    </head>
+    <body>
+        <h1>Event Handlers in JS</h1>
+        <button id="btn">Click Me</button>
+        <p id="para">Waiting for clicking the Button!!</p>
+        <script>
+            const btn=document.getElementById("btn");
+            const para=document.getElementById("para");
+            function Text(){
+                btn.textContent = "Clicked";
+                para.textContent = "Button is clicked!!";
+
+            };
+            btn.addEventListener('click',Text);
+
+
+        </script>
+
+    </body>
+</html>

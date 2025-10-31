@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>Function in js </title>
+
+    </head>
+    <body>
+        <h1>Function in js</h1>
+        <script>//three func() 1.normal fun(),2.parameter func(),3. arrow func()
+            //normal func in it return is optional
+            function Hello(){
+                document.write(" I am an normal function");
+
+            };
+            Hello();
+            document.write(Hello());
+            //parameter func in it return is madnatory
+            function Sum(a,b){
+                return a+b;
+                            
+
+            }
+            document.writeln(Sum(20,100));
+            //arrow function it an non parameter func
+            let Add = ()=>{document.writeln("I am Arrow")}
+            Add();
+            document.writeln(Add());
+            
+            // its an  parameter func(arrow) when we are passing parameter  return is madnatory 
+            let Ad = (n1,n2)=>{return n1+n2};
+            Ad();
+            document.writeln(Ad(2000,5000));
+            
+        </script>
+    </body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form id="studentForm">
+        <label for="studentId">Student ID:</label>
+        <input type="text" id="studentId" required><br><br>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required><br><br>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" required><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" required><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" required min="10" max="100"><br><br>
+
+        <label for="address">Address:</label>
+        <textarea id="address" rows="3" cols="25" required></textarea><br><br>
+
+        <label for="course">Course:</label>
+        <select id="course" required>
+            <option value="">--Select--</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="Physics">Physics</option>
+            <option value="Biology">Biology</option>
+        </select><br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p id="para">Waiting for Result...</p>
+
+    <script>
+        const myform = document.getElementById("studentForm");
+        const para = document.getElementById("para");
+
+        function Form(event) {
+            event.preventDefault(); // prevent reload
+
+            const studentId = document.getElementById("studentId").value;
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const phone = document.getElementById("phone").value;
+            const dob = document.getElementById("dob").value;
+            const age = document.getElementById("age").value;
+            const address = document.getElementById("address").value;
+            const course = document.getElementById("course").value;
+
+            para.textContent = 
+                "✅ Completed !! ID: " + studentId + 
+                ", Name: " + name + 
+                ", Email: " + email + 
+                ", Phone: " + phone + 
+                ", DOB: " + dob + 
+                ", Age: " + age + 
+                ", Address: " + address + 
+                ", Course: " + course;
+
+            myform.reset(); // clear form
+        }
+
+        myform.addEventListener('submit', Form);
+    </script>
+</body>
+</html>

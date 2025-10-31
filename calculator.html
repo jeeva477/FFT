@@ -1,0 +1,93 @@
+ 
+<html lang="en"> 
+<head> 
+<title>Calculator</title> 
+<style> 
+body { 
+display: flex; 
+justify-content: center; 
+align-items: center; 
+min-height: 100vh; 
+background: rgb(229, 225, 225); 
+font-family: Arial, sans-serif; 
+} 
+.calculator { 
+background: #0f0e0e; 
+padding: 20px; 
+border-radius: 12px; 
+box-shadow: 0 4px 12px rgba(9, 43, 236, 0.2); 
+width: 260px; 
+border:10px solid black;
+
+} 
+.display { 
+background: #b3c1c6; 
+color: #fff; 
+font-size: 24px; 
+padding: 15px; 
+border-radius: 8px; 
+text-align: right; 
+margin-bottom: 15px; 
+} 
+.buttons { 
+display: grid; 
+grid-template-columns: repeat(4, 1fr); 
+gap: 10px; 
+} 
+.buttons button { 
+padding: 15px; 
+font-size: 18px; 
+border: none; 
+border-radius: 8px; 
+cursor: pointer; 
+background: grey; 
+box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+} 
+.buttons button:active { 
+background: #ddd; 
+} 
+.buttons .equal { 
+grid-column: span 2; 
+background: rgb(105, 103, 103); 
+color: #fff; 
+} 
+.buttons .zero { 
+grid-column: span 2; 
+} 
+.buttons .orange{ 
+  background: orange; 
+} 
+</style> 
+</head> 
+<body> 
+<div class="calculator"> 
+<div class="display">0</div> 
+<div class="buttons"> 
+<button>AC</button> 
+<button>±</button> 
+<button>%</button> 
+<button class="orange">÷</button> 
+<button>7</button> 
+<button>8</button> 
+<button>9</button> 
+<button class="orange">×</button> 
+<button>4</button> 
+<button>5</button> 
+<button>6</button> 
+<button class="orange">−</button> 
+<button>1</button> 
+<button>2</button> 
+<button>3</button> 
+<button class="orange">+</button> 
+<button class="zero">0</button> 
+<button>.</button> 
+<button class="equal">=</button>
+<button class="clear">clear</button> 
+</div> 
+</div> 
+</body> 
+</html> 
+ 
+ 
+ 
+ 

@@ -1,0 +1,52 @@
+<html>
+
+<head>
+  <title>IMG FILTERS</title>
+</head>
+<style>
+  h1 {
+    text-align: center;
+    color: transparent;
+    text-shadow: 3px 3px 5px black;
+    background: linear-gradient(red, blue, white);
+    -webkit-background-clip: text;
+
+  }
+
+  .orange {
+    height: 100px;
+    width: 100px;
+    filter: blur(2px);
+  }
+
+  .blueberry {
+    height: 100px;
+    width: 100px;
+    filter: brightness(20px);
+    filter: grayscale();
+  }
+
+  .strawberries{
+    height: 100px;
+    width: 100px;
+    filter: brightness(2);
+  }
+  .papaya{
+    height: 100px;
+    width: 100px;
+    filter: contrast(3);
+  }
+</style>
+
+<body>
+  <div>
+    <h1>FRUIT FILTERS</h1>
+    <img class="orange" src="./orange.jpg" alt="orange">
+    <img class="blueberry" src="./blueberry.jpg" alt="blueberry">
+    <img class="strawberries" src="./strawberries.jpeg" alt="strawberries">
+        <img class="papaya" src="./papaya.jpeg" alt="papaya">
+
+  </div>
+</body>
+
+</html>

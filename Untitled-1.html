@@ -1,0 +1,130 @@
+
+<html> 
+<head> 
+<title>BMW</title> 
+<style> 
+body { 
+margin: 0; 
+font-family: Arial, sans-serif; 
+background: #111; 
+color: white; 
+} 
+/* Navbar */ 
+header { 
+display: flex; 
+justify-content: space-between; 
+align-items: center; 
+background: blueviolet; /* KTM Orange */ 
+padding: 15px 30px; 
+border-radius: 0 0 15px 15px; 
+} 
+nav ul { 
+display: flex; 
+list-style: none; 
+padding: 0; 
+margin: 0; 
+} 
+nav ul li { 
+margin: 0 15px; 
+font-size: 18px; 
+cursor: pointer; 
+} 
+nav ul li:hover { 
+text-decoration: underline; 
+} 
+input { 
+height: 35px; 
+width: 220px; 
+padding-left: 10px; 
+border-radius: 5px; 
+border: none; 
+} 
+button { 
+height: 38px; 
+padding: 0 12px; 
+border: none; 
+border-radius: 5px; 
+cursor: pointer; 
+background: black; 
+color: white; 
+font-weight: bold; 
+margin-left: 5px; 
+} 
+button:hover { 
+background: white; 
+color: black; 
+} 
+/* KTM Logo */ 
+.logo { 
+height: 70px; 
+width: 70px; 
+} 
+/* Bike Gallery */ 
+.gallery { 
+display: grid; 
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+gap: 20px; 
+padding: 30px; 
+} 
+.bike-card { 
+background: #222; 
+border-radius: 10px; 
+padding: 15px; 
+text-align: center; 
+transition: transform 0.3s ease; 
+} 
+.bike-card:hover { 
+transform: scale(1.05); 
+} 
+.bike-card img { 
+width: 100%; 
+height: 180px; 
+object-fit: cover; 
+border-radius: 10px; 
+} 
+.bike-card h3 { 
+margin-top: 10px; 
+font-size: 20px; 
+color: #ff6600; 
+} 
+</style> 
+</head> 
+<body> 
+<!-- Navbar --> 
+<header> 
+<nav> 
+<ul> 
+<li>Home</li> 
+<li>About</li> 
+<li>Models</li> 
+<li>Service</li> 
+<li>Contact</li> 
+</ul> 
+</nav> 
+<div> 
+<input type="text" placeholder="Search Here"> 
+<button>🔍</button> 
+<img src="./bmw.webp" alt="KTM Logo" class="logo"> 
+</div> 
+</header> 
+<!-- Bike Gallery --> 
+<section class="gallery"> 
+<div class="bike-card"> 
+<img src="./car4.webp" alt="BMW M3"> 
+<h3>BMW M3</h3> 
+</div> 
+<div class="bike-card"> 
+<img src="./bike1.jpg" alt="BMW"> 
+<h3>BMW </h3> 
+</div> 
+<div class="bike-card"> 
+<img src="./bike2.webp" alt="BMW M1000 RR"> 
+<h3>BMW M1000 RR</h3> 
+</div> 
+<div class="bike-card"> 
+<img src="./bike3.webp" alt="BMW S1000 RR"> 
+<h3>BMW S1000 RR</h3> 
+</div> 
+</section> 
+</body> 
+</html>

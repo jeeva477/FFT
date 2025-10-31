@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>About Me</title>
+        <link rel="stylesheet" href="./name.css">
+    </head>
+    <body>
+        <h1>About Me</h1>
+        <h2 id="name">What is your Name??</h2>
+        <p id="myself">Explain About your Self</p>
+        <button onclick="Text()"> U Know</button>
+        <script>
+            function Text(){
+                const name=document.getElementById("name")
+                const myself=document.getElementById("myself")
+                const body=document.body;
+                name.innerHTML="My name is Aravind"
+                myself.innerHTML="I am BATMAN🦇. I AM from Chennai IN day iam woring at wipro as intern But in night! I AM THE DANGER!!!! "
+                name.style.color="blue"
+                myself.style.color="red"
+                body.style.backgroundColor= "Pink";
+
+            }
+        </script>
+    </body>
+</html>
